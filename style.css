@@ -1,0 +1,273 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 10px 30px;
+    color: white;
+    background-color:rgb(239, 243, 239) ;
+  
+
+
+    border-radius: 10px; 
+    border: solid #4CAF50 ;
+    
+}
+.navlink{
+display: flex;
+list-style: none;
+gap: 30px;
+}
+.navlink li a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 16px;
+    position: bottom right;
+    font-family: 'Times New Roman', Times, serif;
+    gap: 20px;
+font-weight: bold;
+
+}
+.navlink li a:hover{
+    color:#4CAF50;
+    font-size: 20px;
+    font-weight: bold;
+     font-family: 'Times New Roman', Times, serif;
+}
+img {
+  height: 150px;
+  border: 1px solid rgb(255, 255, 255);
+  border-radius: 10px;
+
+}
+.div{
+    background-color: white;
+    width: 70%;
+    border: solid #4CAF50;
+    margin: 30px auto;
+    font-family: 'Times New Roman', Times, serif;
+    color: #4CAF50;
+    padding: 20px;
+    
+    
+  
+}
+.div h1{
+    text-align: center;
+    color: #4CAF50;
+}
+.footer{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(239, 250, 241);
+    color: #4CAF50;
+    margin-top: 50px;
+    justify-content: center;
+    /* align-items: center; */
+    border: solid #4CAF50;
+}
+.footer p{
+   /* width: 70%; */
+ padding: 3px;
+   font-size: 16px; 
+}
+footer h2 {
+    padding: 0;
+    margin: 20px 0 0 0;
+    color: #4CAF50;
+    text-align: center;
+    
+}
+
+/* yh biography ka hy */
+
+
+.q{
+color: #4CAF50;
+    background-color: rgb(239, 250, 241);
+    /* border: 1px; */
+    border-radius: 10px;
+    border: solid #4CAF50;
+    
+    padding: 9px;
+    text-align: center;
+    margin: 30px;
+font-weight: 700;
+}
+.w{
+
+
+    color: #4CAF50;
+    background-color: rgb(239, 250, 241);
+   border: solid #4CAF50;
+    border-radius: 10px;
+    padding: 9px;
+    line-height: 1.6;
+    margin: 30px;
+}
+.a{
+    text-align: bottom center;
+}
+/* yh contact page ki */
+.z{
+    color: #4CAF50;
+    background-color:rgb(239, 255, 241) ;
+    border: solid #4CAF50;
+    border-radius: 10px;
+    padding: 9px;
+    
+    text-align: center;
+}
+.x{
+     color: #4CAF50;
+    background-color:rgb(239, 255, 241) ;
+    border: solid #4CAF50;
+    border-radius: 10px;
+    padding: 9px;
+    
+    text-align: center;
+}
+.c
+{
+ color: #4CAF50;
+    background-color:rgb(239, 255, 241) ;
+    border: solid #4CAF50;
+    border-radius: 10px;
+    padding: 9px;
+    /* align-items: center; */
+    text-align: center;
+}    
+.p{
+    color: #4CAF50;
+    background-color:rgb(239, 255, 241) ;
+    border: solid #4CAF50;
+    border-radius: 10px;
+    padding: 9px;
+    
+    text-align: center;
+}
+.r{
+    color: #4CAF50;
+    background-color:rgb(239, 255, 241) ;
+    border: solid #4CAF50;
+    border-radius: 10px;
+    padding: 9px;
+}
+.r a:hover {
+    color: white;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+/* yh acheivment ka hy */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    background-color: rgb(239, 241, 240) ;
+    border: solid #4CAF50;
+}
+
+.achievement-box1 {
+    background-color: #fff;
+    border: 2px solid #4CAF50;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    width: 1165px;
+
+animation: dawood 3s ;
+    
+    
+}
+.achievement-box2{
+     background-color: #fff;
+    border: 2px solid #4CAF50;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    width: 1165px;
+    animation: hello 3s;
+}
+.achievement-box3{
+     background-color: #fff;
+    border: 2px solid #4CAF50;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    width: 1165px;
+}
+.achievement-box4{
+     background-color: #fff;
+    border: 2px solid #4CAF50;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    width: 1165px;
+}
+
+.achievement-box:hover{
+width: 1200px;
+border-radius: 10px;
+border: 5px solid #4faf4c;
+box-shadow: 9px 6px 5px gray;
+}
+@keyframes dawood {
+    0%{
+        transform: translateY(300px);
+    }
+    100%{
+        transform: translateX(0);
+    }
+}
+@keyframes hello {
+    0%{
+        transform: translateX(300px);
+        opacity: 0;
+    }
+    100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+
+.achievement-box h2 {
+    color: #4CAF50;
+    margin-bottom: 10px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    
+    background-color: #f5f5f5;
+    padding: 20px;
+}
+
+/* yh gallery ka hyy */
+h1 {
+    color: #4CAF50;
+    margin-bottom: 30px;
+}
+
+
+
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;   
+    gap: 20px;                 
+}
+
+.gallery img {
+    width: 300px;
+    height: 200px;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+
